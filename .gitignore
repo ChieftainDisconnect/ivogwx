@@ -1,0 +1,24 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Binários
+*.exe
+bitdash-standalone/bin/
+bitdash-standalone/dist/
+bitdash-standalone/bitdash
+
+# Dados locais do usuário (nunca versionar)
+BitDashData/
+*.db
+*.db-wal
+*.db-shm
+*.vault.zip
+*.vault.zip.bak
+*.vault.zip.tmp
+
+# Ambiente
+.env
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
